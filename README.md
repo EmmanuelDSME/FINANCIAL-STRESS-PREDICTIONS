@@ -50,8 +50,14 @@ Tracked across 7 distinct transaction channels—paybill, merchantpay, transfer_
 ​Model Development & Optimization: Benchmark tree-based and linear classifiers (Logistic Regression, LightGBM, XGBoost, CatBoost) with cross-validation and threshold tuning.
 
 ​Evaluation & Interpretation: Assess performance using ROC-AUC, PR-AUC, F1-Score, and Log-Loss, utilizing feature importance/SHAP plots to surface key early-warning indicators of liquidity stress.
+
 ​🚀 Expected Deliverables
+
 ​Well-documented Jupyter Notebook detailing EDA, feature engineering, modeling, and validation.
+
 ​Visualizations illustrating balance erosion and transaction shifts preceding liquidity stress.
+
 ​Model comparison benchmarks and justification of the chosen architecture.
+
 ​Summary of key behavioral insights and business recommendations.
+
